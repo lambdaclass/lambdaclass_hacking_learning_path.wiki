@@ -12,7 +12,7 @@ The group gathers on Tuesdays at 17:00. Ping the organizer to get added to the c
 Posibles textos para leer. Pueden ser libros, capitulos de los mismos, videos de charlas interesantes, papers. 
 Lo ideal es que lleve 1 o 2 horas leerlo.
 
-## texts are selected
+### texts are selected
 - After the tuesday session, the organizer posts a new voting form in LambdaClass's #tech_talk slack channel. 
 - The voting is open from wednesday to friday, and the result announced on friday.
 
