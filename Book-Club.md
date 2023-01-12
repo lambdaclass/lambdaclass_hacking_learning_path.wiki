@@ -1,22 +1,28 @@
+## What
 Some of us at Lambda have formed a reading club, where we propose, vote, select, read, and discuss books, papers, posts, videos, or any material we feel is interesting or advances our skills as developers and humans.
 
-## What
+The book club has an organizer, which is a member who volunteers to set up the voting forms, do announcements, update the wiki, etc.
+
 Currently reading: TBD
 
 ## When
-The group gathers on Tuesdays at 17:00. Ping the organizer to get added to the calendar event.
+The group gathers every other tuesday at 17:00. 
+Ping the organizer to get added to the calendar event.
 
 ## How 
 
 ### to propose a book/post/talk
-Posibles textos para leer. Pueden ser libros, capitulos de los mismos, videos de charlas interesantes, papers. 
-Lo ideal es que lleve 1 o 2 horas leerlo.
+If you find an interesting talk, blog post, paper, or book chapters to recommend and would like to add to the list of, you can:
+1. edit this wiki and add it to the appropriate section in Suggestions
+2. notify the organizer
 
 ### texts are selected
-- After the tuesday session, the organizer posts a new voting form in LambdaClass's #tech_talk slack channel. 
-- The voting is open from wednesday to friday, and the result announced on friday.
+1. After the tuesday session, the organizer posts a new voting form in LambdaClass's #tech_talk slack channel. 
+2. The voting is open from wednesday to friday, and the result announced on friday.
 
 ### to run the book club
+
+TODO
 
 ## Previously Read
 - Coders at work
@@ -38,7 +44,7 @@ Lo ideal es que lleve 1 o 2 horas leerlo.
 - A Philosophy of Software Design (John Ousterhout)
   - We read the entire book.
 
-## Future suggestions
+## Suggestions
 
 ### Papers
 - [Thinking Methodically About Performance (Brendan Gregg)](https://cacm.acm.org/magazines/2013/2/160167-thinking-methodically-about-performance/fulltext)
