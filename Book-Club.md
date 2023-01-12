@@ -16,6 +16,8 @@ Lo ideal es que lleve 1 o 2 horas leerlo.
 - After the tuesday session, the organizer posts a new voting form in LambdaClass's #tech_talk slack channel. 
 - The voting is open from wednesday to friday, and the result announced on friday.
 
+### to run the book club
+
 ## Previously Read
 - Coders at work
 - The Mythical Man-Month + The Tar Pit (Frederick Brooks)
@@ -75,8 +77,6 @@ Lo ideal es que lleve 1 o 2 horas leerlo.
 - Is Parallel Programming Hard, And, If So, What Can You Do About It?
   - [Online](https://mirrors.edge.kernel.org/pub/linux/kernel/people/paulmck/perfbook/perfbook.html)
   - [PDF](http://kernel.org/pub/linux/kernel/people/paulmck/perfbook/perfbook-e2.pdf)
-
-## How to run the book club
 
 ## Members
 
