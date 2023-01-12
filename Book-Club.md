@@ -26,14 +26,12 @@ TODO
 
 ## Previously Read
 - Coders at work
-- The Mythical Man-Month + The Tar Pit (Frederick Brooks)
+- **The Mythical Man-Month + The Tar Pit** (Frederick Brooks)
   - The first two (short) chapters, published in the mid-70s on his experience in the 60s working on IBM's OS/360.
   - [Versión '75](https://lambdaclass.slack.com/archives/CJBHLTF2A/p1603300086230200)
   - [Versión '95](http://libgen.rs/book/index.php?md5=1463C19523CD01779A44C26F628308A4)
 - [**A Pipeline Made of Airbags** (Fred Hebert)](https://ferd.ca/a-pipeline-made-of-airbags.html)
 - [**Complexity Has to Live Somewhere** (Fred Hebert)](https://ferd.ca/complexity-has-to-live-somewhere.html)
-- **The Mythical Man-Month + The Tar Pit** (Frederick Brooks) 
-  - Chapters 1 & 2
 - [**You can Change Your Organization or Change Your Organization** (James Shore)](https://www.jamesshore.com/v2/projects/change-diary)
   - We read all the entries from this autobiographic diary about how to tackle organizational change.
 - **Understanding, detecting and localizing partial failures in large system software**
